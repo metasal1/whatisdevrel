@@ -49,7 +49,7 @@ export default function Contributors() {
               width="180"
               height="180"
             />
-            <h3 className="title font-mediumtext-lg mb-1 font-sans font-medium leading-6">
+            <h3 className="title text-lg mb-1 font-sans font-medium leading-6">
               {person.name}
             </h3>
             <p className="text-base">{person.role}</p>
