@@ -13,7 +13,7 @@ export default function Contributors() {
       name: "Lee Robinson",
       role: "Vercel",
       imageUrl: "/lee_grayscale.png",
-      twitterUrl: "https://twitter.com/leeerob",
+      twitterUrl: "https://twitter.com/leerob",
       websiteUrl: "https://leerob.io/",
     },
     {

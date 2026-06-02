@@ -9,7 +9,7 @@ This is a website that explains what developer relations is, how to get a job do
 ## Contributors
 
 - [Hassan El Mghari](https://twitter.com/nutlope)
-- [Lee Robinson](https://twitter.com/leeerob)
+- [Lee Robinson](https://twitter.com/leerob)
 - [Cami Ramos](https://twitter.com/camiinthisthang)
 - [Swyx](https://twitter.com/swyx)
 - [Omar](https://twitter.com/OuhraOmar)
